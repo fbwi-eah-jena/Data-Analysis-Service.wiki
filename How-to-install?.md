@@ -14,13 +14,13 @@ If the database should be installed locally this [guide](https://docs.mongodb.co
 When there is everything ready your own personal URI should replace the one in the existing 'server.js'.
  
 In the URI there is your Username, Password and several other information about your database. More information about the URI can be found [here.](https://docs.mongodb.com/manual/reference/connection-string/)
-To read something from the database open the server.js. After the app.get(…) there will be the search function. 
+To read something from the database open the 'server.js'. After the `app.get(…)` there will be the search function. 
  
-In this case we want to search in the collection called “fancydrink” and find all entries and count them. After the database counted the amount of entries, it will write that number into the variable “result”. Now we create another variable, called as you wish, and write the number into this one.
+In this case we want to search in the collection called “fancydrink” and find all entries and count them. After the database counted the amount of entries, it will write that number into the variable 'result'. Now we create another variable, called as you wish, and write the number into this one.
 If you want to search specifically just write it into the brackets after .find like in the next example.
  
-Here I searched for FruitJuice with the restriction of “1”. 1 equals “orangejuice” in the database. So, I wanted that the mongodb finds all entries who got “orangejuice” in them and to count the entries. This number will again be saved into the variable “result” and will be written into another variable.  
-Except of count there are many other possibilities. For example, you can use “toArray” so that the database will write the complete results of that search into an array.
+Here I searched for FruitJuice with the restriction of “1”. 1 equals “orangejuice” in the database. So, I wanted that the mongodb finds all entries who got “orangejuice” in them and to count the entries. This number will again be saved into the variable 'result' and will be written into another variable.  
+Except of count there are many other possibilities. For example, you can use toArray so that the database will write the complete results of that search into an array.
 
 
 ***
