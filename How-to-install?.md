@@ -3,7 +3,7 @@ Copy the data analysis services files from github to your computer. Install the 
 
 Go to the directory from data analysis service using cmd and install the required Node-Modules (`npm install`). After that you have to install further Node-Modules called 'mqtt' and 'date-format'.
 
-If you want to use the included MongoDB-database and database-server go on with STEP 3. If you want to set up your own MongoDB database and server database continue with STEP 2
+If you want to use the included MongoDB-database and database-server **go on with STEP 3**. If you want to set up your own MongoDB database and server database **continue with STEP 2**.
 
 ***
 
