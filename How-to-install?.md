@@ -28,10 +28,8 @@ Except of count there are many other possibilities. For example, you can use toA
 ### STEP 3: Function Test
 To start the services use `node server.js` in cmd. If everything worked the service will tell you in the console that he's 'connected to the mqtt broker' and 'listening to 3000'. Now you can open the webpage of the Data-Analysis-Service with navigating to ‘localhost:3000‘ in a browser of your choice.
 
-![](https://picload.org/thumbnail/ddlwrwci/webseite1.jpg)
-
-???
--bild von der Webseite
--bild von einem Diagramm
+![](http://up.picr.de/31526725qk.jpg)
 
 Once the page is entered the server will start to collect all relevant data from the MongoDB-database. This process is being viewable via the command prompt. To refresh the data just hit F5 and the server will collect the data again from the database.
+
+![](http://up.picr.de/31526738us.jpg)
