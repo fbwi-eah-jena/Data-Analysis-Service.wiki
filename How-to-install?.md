@@ -13,7 +13,7 @@ Go to the directory from data analysis service using cmd and install the require
 To start the services use `node server.js` in cmd. If everything worked the service will tell you in the console that he's 'connected to the mqtt broker' and 'listening to 3000'. Now you can open the webpage of the Data-Analysis-Service with navigating to ‘localhost:3000‘ in a browser of your choice.
 
 ![my fancy drink analytics](http://www.bilder-upload.eu/show.php?file=adf367-1515946604.png)
-![](http://www.bilder-upload.eu/show.php?file=adf367-1515946604.png)
+![](https://picload.org/view/ddlwrwci/webseite1.png.html)
 
 Once the page is entered the server will start to collect all relevant data from the MongoDB-database. This process is being viewable via the command prompt. To refresh the data just hit F5 and the server will collect the data again from the database.
 
