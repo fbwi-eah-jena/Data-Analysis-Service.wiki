@@ -7,7 +7,7 @@ If you want to use the included MongoDB-database and database-server go on with 
 
 ***
 
-### STEP 2: 
+### STEP 2: Setup your own Dataserver
 
 At first you will need to setup your own mongodb. This can be done locally on your machine or online on some free cloud database providers like: 'cloud.mongodb.com'. A tutorial how to do it can be found [here.](https://docs.atlas.mongodb.com/getting-started/)
 If the database should be installed locally this [guide](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/) will help. 
