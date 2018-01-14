@@ -1,0 +1,1 @@
+Detailed documentation will be added in the next days! (14.01.18)
