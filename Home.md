@@ -4,4 +4,4 @@ This service provides visual analysis for the i4.0-demo. Therefor every message 
 
 If you want to install and test this service, please visit the 'How to install'.
 
-If you need datailed information and documentation, visit the 'Documentation'.
+If you need detailed information and documentation, visit the 'Documentation'.
