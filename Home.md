@@ -1,4 +1,4 @@
-# Welcome to the Data-Analysis-Service wiki!
+# Welcome to the Data-Analysis-Service Wiki!
 
 This service provides visual analysis for the i4.0-demo. Therefor every message of the other services will be analyzed, recorded and displayed on the website.
 
