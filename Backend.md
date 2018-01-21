@@ -36,7 +36,7 @@ Now we are ready to connect to the mqttClient. After we created the connection a
 
 To ensure that you always send the right data to the mongoDB you must figure out the right data from the message. The messages from other services are mostly following the rules of an json object. The message we get from the broker are following those rules. Now its task to go through the message with the help of java script and pick the right values out. As a short example that’s how the message looks like from the “orderservice”.
 
-![](http://up.picr.de/31589334jy.jpg)
+![](http://up.picr.de/31590378vd.jpg)
 
 In the previous picture you see how the published message from the “orderservice” to the topic “order/new” looks like. As an example how we go through the code and took the important value out we will have a closer look at the token at the beginning of the message. The following picture show the java script code which handle the value token.
 
