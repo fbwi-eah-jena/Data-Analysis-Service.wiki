@@ -32,13 +32,15 @@ To ensure that you always send the right data to the MongoDB you must figure out
 
 ![](http://up.picr.de/31590378vd.jpg)
 
-In the previous picture you see how the published message from the “orderservice” to the topic “order/new” looks like. As an example how we go through the code and took the important value out we will have a closer look at the token at the beginning of the message. The following picture show the java script code which handle the value token.
+In the previous picture you see how the published message from the “orderservice” to the topic “order/new” looks like. As an example how we go through the code and took the important value out we will have a closer look at the token at the beginning of the message. The following picture show the java script code from "write.js" which handle the value token.
 
 ![](http://up.picr.de/31589349jj.jpg)
 
-At first we check the topic of an incoming message using if-clauses. Following we set a variable called `regex` where we tell that we search the string “token” and a result we want to get the indices. Then we execute the search in the message string by using another variable called "result". "result" contains now the indices of the first letter from the value “token”. With that knowledge we can add the number of the indices until the real token began and search the length of the token (which is always 10). The token is saved into the variable token and will appear in the console log to prove if everything went right.
+At first we check the topic of an incoming message using if-clauses. Following we set a variable called `regex` where we tell that we search the string “token” and a result we want to get the indices. Then we execute the search in the message string by using another variable called "result". "Result" contains now the indices of the first letter from the value “token”. With that knowledge we can add the number of the indices until the real token began and search the length of the token (which is always 10). The token is saved into the variable token and will appear in the console log to prove if everything went right.
 
 ![](http://up.picr.de/31589351fd.jpg)
+
+In this way every important data will be written into variables as you can see in the code. Also the main information of the messages with the "products"-topic will be handled in this way.
 
 ***
 
