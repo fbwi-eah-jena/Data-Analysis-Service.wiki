@@ -8,19 +8,19 @@ Further we told the server that he is listen to localhost:3000 and that we want 
 
 ## 2. Mosquitto MQTT Broker
 
-### a) What's MQTT
+### 2.1 What's MQTT
 
 The MQTT connectivity protocol is created to deal with larger numbers of messages in the “Internet of Things” environment. Through its lightweight design it is fast and can handle a lot of traffic.
 
-### b) Broker
+### 2.2 Broker
 
 Broker also known as “middleware” or “man in the middle” is the point where every message is going through. To ensure the communication in a machine-to-machine (M2M) field its necessary to use a broker. The big advantage with a broker is that every service can publish a message without knowing the address of another service. The broker is the heart part for the communication between the services. [(look here)](http://whatis.techtarget.com/definition/message-broker)
 
-### c) Mosquitto
+### 2.3 Mosquitto
 
 As MQTT Broker we installed the so called: “Mosquitto MQTT Broker”. The Mosquitto Broker has a lot of functions which are useful to track all the messages which get published through the broker. Moreover, you are also allowed to publish or subscribe messages directly from the consol. Visit our “How to install?” for further information about the installation.
 
-### d) Subscribe a topic
+### 2.4 Subscribe a topic
 
 As a monitoring service we must know all messages which are published to the broker. Therefore, our service must subscribe to all published messages in our service environment. To do that we have to connect our services with the broker first.
 
