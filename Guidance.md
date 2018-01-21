@@ -16,7 +16,7 @@ The MQTT connectivity protocol is created to deal with larger numbers of message
 
 ### b) Broker
 
-Broker also known as “middleware” or “man in the middle” is the point where every message is going through. To ensure the communication in a machine-to-machine (M2M) field its necessary to use a broker. The big advantage with a broker is that every service can publish a message without knowing the address of another service. The broker is the heart part for the communication between the services. [(look here)](2)	http://whatis.techtarget.com/definition/message-broker)
+Broker also known as “middleware” or “man in the middle” is the point where every message is going through. To ensure the communication in a machine-to-machine (M2M) field its necessary to use a broker. The big advantage with a broker is that every service can publish a message without knowing the address of another service. The broker is the heart part for the communication between the services. [(look here)](http://whatis.techtarget.com/definition/message-broker)
 
 ### c) Mosquitto
 
