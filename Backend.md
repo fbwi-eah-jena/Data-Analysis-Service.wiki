@@ -6,7 +6,7 @@ To use our service, we had to start an NodeJS Server which get created by the se
 
 Further we told the server that he is listen to localhost:3000 and that we want to get a console log so we see if the NodeJS Server is running. The NodeJS server has a great usage in a local environment. [(look here)](http://mqtt.org/)
 
-## 2. Broker (Mosquitto) – MQTT Broker
+## 2. Mosquitto MQTT Broker
 
 ### a) What's MQTT
 
