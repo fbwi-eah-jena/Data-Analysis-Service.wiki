@@ -60,7 +60,7 @@ Beside that we also worked with some consol log which provide us some informatio
 
 ## 5. Node.js-Server
 
-In order to communicate via web browser with the database we were in need of a server, who performs the operations of calling the database and returns the result to be used and shown in the browser. We used Express to set up our server.
+In order to communicate via web browser with the database we were in need of a server, who performs the operations of calling the database and returns the result to be used and shown in the browser. We used the "Express"-module to set up our server.
 
 ![](http://up.picr.de/31589637gw.jpg)
 
@@ -76,4 +76,4 @@ After we set up the vie engine, the server should now render the web page and ha
 
 ![](http://up.picr.de/31589672pr.jpg)
 
-Special to Embedded JavaScript the new index.ejs hat to be located in the views directory in the root and the CSS, images and JavaScript directories need to be in a folder called public. [(look here)](http://expressjs.com/de/)
+Special to Embedded JavaScript the new "index.ejs" hat to be located in the views directory in the root and the CSS, images and JavaScript directories need to be in a folder called public. [(look here)](http://expressjs.com/de/)
