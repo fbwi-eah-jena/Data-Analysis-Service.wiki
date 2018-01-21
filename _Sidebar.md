@@ -12,12 +12,11 @@
 
 ## Guidance
 ### [Backend](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend)
-* [Node.js-Server](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#1-nodejs-server)
-* [Mosquitto MQTT Broker](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#2-mosquitto-mqtt-broker)
-* [Extract information from an json-object](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#3-extract-information-from-an-json-object)
-* [Publish data to MongoDB](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#4-publish-data-to-mongodb)
-* [Consol log for testing](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#5-consol-log-for-testing)
-* [Dataserver](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#6-dataserver)
+* [Mosquitto MQTT Broker](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#1-mosquitto-mqtt-broker)
+* [Extract information from an json-object](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#2-extract-information-from-an-json-object)
+* [Publish data to MongoDB](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#3-publish-data-to-mongodb)
+* [Consol log for testing](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#4-consol-log-for-testing)
+* [Dataserver](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend#5-nodejs-server)
 ### [Frontend](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Frontend)
 ### [MongoDB](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/MongoDB)
 
