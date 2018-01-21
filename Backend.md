@@ -1,28 +1,18 @@
-## 1. Node.js-Server
+## 1. Mosquitto MQTT Broker
 
-To use our service, we had to start an Node.js-Server which get created by the "server.js" file. There we create a server by simply using the command as shown in the picture below.
-
-![](http://up.picr.de/31589213ze.jpg)
-
-Further we told the server that he is listen to "localhost:3000" and that we want to get a console log so we see if the Node.js-Server is running. The Node.js-Server has a great usage in a local environment.
-
-***
-
-## 2. Mosquitto MQTT Broker
-
-### 2.1 What's MQTT
+### 1.1 What's MQTT
 
 The MQTT connectivity protocol is created to deal with larger numbers of messages in the "Internet of Things" environment. Through its lightweight design it is fast and can handle a lot of traffic. [(look here)](http://mqtt.org/)
 
-### 2.2 Broker
+### 1.2 Broker
 
 Broker also known as "middleware" or "man in the middle" is the point where every message is going through. To ensure the communication in a machine-to-machine (M2M) field its necessary to use a broker. The big advantage with a broker is that every service can publish a message without knowing the address of another service. The broker is the heart part for the communication between the services. [(look here)](http://whatis.techtarget.com/definition/message-broker)
 
-### 2.3 Mosquitto
+### 1.3 Mosquitto
 
 As MQTT Broker we installed the so called: “Mosquitto MQTT Broker”. The Mosquitto Broker has a lot of functions which are useful to track all the messages which get published through the broker. Moreover, you are also allowed to publish or subscribe messages directly from the consol. Visit our ["How to install"](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/How-to-install%3F) for further information about the installation.
 
-### 2.4 Subscribe a topic
+### 1.4 Subscribe a topic
 
 As a monitoring service we must know all messages which are published in the broker. Therefore, our service must subscribe to all published messages in our service environment. To do that we have to connect our services with the broker first.
 
@@ -36,7 +26,7 @@ Now we are ready to connect to the MQTT-client. After we created the connection 
 
 ***
 
-## 3. Extract information from an JSON-object
+## 2. Extract information from an JSON-object
 
 To ensure that you always send the right data to the MongoDB you must figure out which data you need from the message. The messages from other services are mostly following the rules of an JSON-object. Now its task to go through the message with the help of java script and pick the important values out. As a short example that’s how the message looks like from the “orderservice”.
 
@@ -52,7 +42,7 @@ At first we check the topic of an incoming message using if-clauses. Following w
 
 ***
 
-## 4. Publish data to MongoDB
+## 3. Publish data to MongoDB
 
 After we got all necessary values from the message we upload the values to the MongoDB. To write the values into the MongoDB we use the following code.
 
@@ -62,13 +52,13 @@ First, we connect with the MongoClient [(How to set up your MongoDB can be find 
 
 ***
 
-## 5. Consol log for testing
+## 4. Consol log for testing
 
 Beside that we also worked with some consol log which provide us some information about the status of the MQTT-broker, the subscribed messages and the messages which we uploaded into the mongoDB. It was an essential part to increase our workflow.
 
 ***
 
-## 6. Dataserver
+## 5. Node.js-Server
 
 In order to communicate via web browser with the database we were in need of a server, who performs the operations of calling the database and returns the result to be used and shown in the browser. We used Express to set up our server.
 
