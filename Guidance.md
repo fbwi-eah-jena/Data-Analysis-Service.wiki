@@ -10,19 +10,19 @@ Further we told the server that he is listen to localhost:3000 and that we want 
 
 ## 2. Broker (Mosquitto) – MQTT Broker
 
-### a. What's MQTT
+### a) What's MQTT
 
 The MQTT connectivity protocol is created to deal with larger numbers of messages in the “Internet of Things” environment. Through its lightweight design it is fast and can handle a lot of traffic.(1)
 
-### b. Broker
+### b) Broker
 
 Broker also known as “middleware” or “man in the middle” is the point where every message is going through. To ensure the communication in a machine-to-machine (M2M) field its necessary to use a broker. The big advantage with a broker is that every service can publish a message without knowing the address of another service. The broker is the heart part for the communication between the services.(2)
 
-### c. Mosquitto
+### c) Mosquitto
 
 As MQTT Broker we installed the so called: “Mosquitto MQTT Broker”. The Mosquitto Broker has a lot of functions which are useful to track all the messages which get published through the broker. Moreover, you are also allowed to publish or subscribe messages directly from the consol. Visit our “How to install?” for further information about the installation.
 
-### d. Subscribe a topic
+### d) Subscribe a topic
 
 As a monitoring service we must know all messages which are published to the broker. Therefore, our service must subscribe to all published messages in our service environment. To do that we have to connect our services with the broker first.
 
@@ -36,3 +36,22 @@ Now we are ready to connect to the mqttClient. After we created the connection a
 
 ## 3. Extract Information from an json-object
 
+To ensure that you always send the right data to the mongoDB you must figure out the right data from the message. The messages from other services are mostly following the rules of an json object. The message we get from the broker are following those rules. Now its task to go through the message with the help of java script and pick the right values out. As a short example that’s how the message looks like from the “orderservice”.
+
+![](http://up.picr.de/31589334jy.jpg)
+
+In the previous picture you see how the published message from the “orderservice” to the topic “order/new” looks like. As an example how we go through the code and took the important value out we will have a closer look at the token at the beginning of the message. The following picture show the java script code which handle the value token.
+
+![](http://up.picr.de/31589349jj.jpg)
+
+The first thing we do with the message is that we look if we already know this topic by using if clauses. Following we set a variable called regex where we tell that we search the string “token” and a result we want to get the indices. Then we execute the search in the message string by using another variable called result. Result contains now the indices of the first letter from the value “token”. With that knowledge we can add the number of the indices until the real token began and search the length of the token (which is always 10). The token is saved into the variable token and will appear in the console log to prove if everything went right.
+
+![](http://up.picr.de/31589351fd.jpg)
+
+## 4. Publish data to MongoDB
+
+After we got all necessary values from the message we upload the values to the mongoDB. To write the values into the mongoDB we use the following code.
+
+![](http://up.picr.de/31589389uy.jpg)
+
+First, we connect with the MongoClient [(How to set up your MongoDB can be find here)](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/How-to-install%3F) via the URI. To write the values into the Database we use insertMany on the data base collection ‘fancydrink’. As shown in the picture we now give the values to the database by first giving the name “Topic” and then the value topic. We also used arrays for the ID which made it much easier to search for the values in the message.
