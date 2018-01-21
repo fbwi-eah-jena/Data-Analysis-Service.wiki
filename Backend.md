@@ -4,7 +4,7 @@ To use our service, we had to start an Node.js-Server which get created by the "
 
 ![](http://up.picr.de/31589213ze.jpg)
 
-Further we told the server that he is listen to "localhost:3000" and that we want to get a console log so we see if the Node.js-Server is running. The Node.js-Server has a great usage in a local environment. [(look here)](http://mqtt.org/)
+Further we told the server that he is listen to "localhost:3000" and that we want to get a console log so we see if the Node.js-Server is running. The Node.js-Server has a great usage in a local environment.
 
 ***
 
@@ -12,7 +12,7 @@ Further we told the server that he is listen to "localhost:3000" and that we wan
 
 ### 2.1 What's MQTT
 
-The MQTT connectivity protocol is created to deal with larger numbers of messages in the "Internet of Things" environment. Through its lightweight design it is fast and can handle a lot of traffic.
+The MQTT connectivity protocol is created to deal with larger numbers of messages in the "Internet of Things" environment. Through its lightweight design it is fast and can handle a lot of traffic. [(look here)](http://mqtt.org/)
 
 ### 2.2 Broker
 
