@@ -6,17 +6,17 @@ To use our service, we had to start an NodeJS Server which get created by the se
 
 ![](http://up.picr.de/31589213ze.jpg)
 
-Further we told the server that he is listen to localhost:3000 and that we want to get a console log so we see if the NodeJS Server is running. The NodeJS server has a great usage in a local environment.
+Further we told the server that he is listen to localhost:3000 and that we want to get a console log so we see if the NodeJS Server is running. The NodeJS server has a great usage in a local environment. [(look here)](http://mqtt.org/)
 
 ## 2. Broker (Mosquitto) – MQTT Broker
 
 ### a) What's MQTT
 
-The MQTT connectivity protocol is created to deal with larger numbers of messages in the “Internet of Things” environment. Through its lightweight design it is fast and can handle a lot of traffic.(1)
+The MQTT connectivity protocol is created to deal with larger numbers of messages in the “Internet of Things” environment. Through its lightweight design it is fast and can handle a lot of traffic.
 
 ### b) Broker
 
-Broker also known as “middleware” or “man in the middle” is the point where every message is going through. To ensure the communication in a machine-to-machine (M2M) field its necessary to use a broker. The big advantage with a broker is that every service can publish a message without knowing the address of another service. The broker is the heart part for the communication between the services.(2)
+Broker also known as “middleware” or “man in the middle” is the point where every message is going through. To ensure the communication in a machine-to-machine (M2M) field its necessary to use a broker. The big advantage with a broker is that every service can publish a message without knowing the address of another service. The broker is the heart part for the communication between the services. [(look here)](2)	http://whatis.techtarget.com/definition/message-broker)
 
 ### c) Mosquitto
 
