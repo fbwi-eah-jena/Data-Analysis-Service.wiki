@@ -16,4 +16,4 @@ At the current state (21.01.2018) the main data of the messages with the ‘orde
 
 If you want to install and test this service, please visit the ['How to install?'](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/How-to-install%3F).
 
-If you need detailed information and documentation, visit the ['Guidance'](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend).
+If you need detailed information and documentation, visit the Guidance (['Backend'](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Backend), [Frontend](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Frontend) and [MongoDB](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/MongoDB)).
