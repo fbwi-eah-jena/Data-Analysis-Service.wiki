@@ -6,6 +6,10 @@ Therefor every published message of the other services will be analysed and reco
 
 ***
 
+At the current state (21.01.2018) the main data of the messages with the ‘order/new’-topic (Order-Service) and the ‘product’-topic (Stock-Service) will be written into the database. At the web page only the amount of ordered juices, purees and pieces is visualized in seperate diagrams.
+
+***
+
 If you want to install and test this service, please visit the ['How to install?'](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/How-to-install%3F).
 
 If you need detailed information and documentation, visit the ['Documentation'](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/Documentation).
