@@ -55,3 +55,7 @@ After we got all necessary values from the message we upload the values to the m
 ![](http://up.picr.de/31589389uy.jpg)
 
 First, we connect with the MongoClient [(How to set up your MongoDB can be find here)](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/How-to-install%3F) via the URI. To write the values into the Database we use insertMany on the data base collection ‘fancydrink’. As shown in the picture we now give the values to the database by first giving the name “Topic” and then the value topic. We also used arrays for the ID which made it much easier to search for the values in the message.
+
+## 5. consol log for testing
+
+Beside that we also worked with some consol log which provide us some information about the status of the mqtt-broker, the subscribed messages and the messages which we uploaded into the mongoDB. It was an essential part to increase our workflow.
