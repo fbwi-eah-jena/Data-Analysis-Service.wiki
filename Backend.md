@@ -57,3 +57,23 @@ First, we connect with the MongoClient [(How to set up your MongoDB can be find 
 ## 5. consol log for testing
 
 Beside that we also worked with some consol log which provide us some information about the status of the mqtt-broker, the subscribed messages and the messages which we uploaded into the mongoDB. It was an essential part to increase our workflow.
+
+## 6. Dataserver
+
+In order to communicate via web browser with the database we were in need of a server, who performs the operations of calling the database and returns the result to be used and shown in the browser. We used Express to set up our server.
+
+![](http://up.picr.de/31589637gw.jpg)
+
+With these few lines of code the server gets started on localhost:3000 and connects to the MongoDB. When a browser now opens localhost:3000 the server starts to do the operations called in the app.get function.
+
+![](http://up.picr.de/31589648ok.jpg)
+
+In this example the server should send the command to find all entries in the “fancydrink”-collection and count them. The result will be saved in a variable. After the server catches all the data we want and saved them in variables we want the server to render the web page. At first, we had to choose a view engine. In this case Embedded JavaScript (ejs) was chosen because of the simplicity to use. Ejs allows to use JavaScript directly into HTML without the usual <script>-tag.
+
+![](http://up.picr.de/31589669xu.jpg)
+
+After we set up the vie engine, the server should now render the web page and hand over the variables to the browser.
+
+![](http://up.picr.de/31589672pr.jpg)
+
+Special to Embedded JavaScript the new index.ejs hat to be located in the views directory in the root and the CSS, images and JavaScript directories need to be in a folder called public.
