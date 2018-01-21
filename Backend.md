@@ -76,4 +76,4 @@ After we set up the vie engine, the server should now render the web page and ha
 
 ![](http://up.picr.de/31589672pr.jpg)
 
-Special to Embedded JavaScript the new index.ejs hat to be located in the views directory in the root and the CSS, images and JavaScript directories need to be in a folder called public.
+Special to Embedded JavaScript the new index.ejs hat to be located in the views directory in the root and the CSS, images and JavaScript directories need to be in a folder called public. [(look here)](http://expressjs.com/de/)
