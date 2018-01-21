@@ -2,6 +2,6 @@ The web page is apart from the .ejs ending a normal html page. We used bootstrap
 
 ![](http://up.picr.de/31589764vo.jpg)
 
-The diagrams are displayed with chartsjs. Chartjs is a free collection of JavaScripts to generate diagrams and charts. They can be inserted directly into the web page via <script>-tags. The variables from the server will now be written into the diagram with the usage of the Embedded JavaScript.
+The diagrams are displayed with chartsjs. Chartjs is a free collection of JavaScripts to generate diagrams and charts. They can be inserted directly into the web page via <script>-tags. The variables from the server will now be written into the diagram with the usage of the Embedded JavaScript. ([look here](https://getbootstrap.com/) and [here](http://www.chartjs.org/))
 
 ![](http://up.picr.de/31589802lr.jpg)
