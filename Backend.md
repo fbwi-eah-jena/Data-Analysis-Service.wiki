@@ -40,7 +40,7 @@ At first we check the topic of an incoming message using if-clauses. Following w
 
 ![](http://up.picr.de/31589351fd.jpg)
 
-In this way every important data will be written into variables as you can see in the code. Also the main information of the messages with the "products"-topic will be handled in this way.
+In this way every important data will be written into variables as you can see in the code. Also the messages of the Stock-Service with "product"-topic will be handled in a similar way.
 
 ***
 
