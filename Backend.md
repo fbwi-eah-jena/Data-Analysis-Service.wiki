@@ -1,5 +1,3 @@
-# Backend
-
 ## 1. Node.js-Server
 
 To use our service, we had to start an NodeJS Server which get created by the server.js file. There we create a server by simply using the command as shown in the picture below.
