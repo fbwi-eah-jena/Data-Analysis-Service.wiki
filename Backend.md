@@ -70,7 +70,7 @@ With these few lines of code the server gets started on localhost:3000 and conne
 
 ![](http://up.picr.de/31589648ok.jpg)
 
-In this example the server should send the command to find all entries in the “fancydrink”-collection and count them. The result will be saved in a variable. After the server catches all the data we want and saved them in variables we want the server to render the web page. At first, we had to choose a view engine. In this case Embedded JavaScript (ejs) was chosen because of the simplicity to use. Ejs allows to use JavaScript directly into HTML without the usual <script>-tag.
+In this example the server should send the command to find all entries in the “fancydrink”-collection and count them. The result will be saved in a variable. After the server catches all the data we want and saved them in variables we want the server to render the web page. At first, we had to choose a view engine. In this case Embedded JavaScript (ejs) was chosen because of the simplicity to use. Ejs allows to use JavaScript directly into HTML without the usual `<script>`-tag.
 
 ![](http://up.picr.de/31589669xu.jpg)
 
