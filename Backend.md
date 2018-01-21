@@ -32,7 +32,7 @@ The first line ensure that we already installed the mqtt module. The second line
 
 Now we are ready to connect to the mqttClient. After we created the connection and the console.log is showing that, we are also able to subscribe immediately to the topics of the mqtt broker. With the usage of the “#” we say that we want to subscribe to all messages published from other services.
 
-## 3. Extract Information from an json-object
+## 3. Extract information from an json-object
 
 To ensure that you always send the right data to the mongoDB you must figure out the right data from the message. The messages from other services are mostly following the rules of an json object. The message we get from the broker are following those rules. Now its task to go through the message with the help of java script and pick the right values out. As a short example that’s how the message looks like from the “orderservice”.
 
