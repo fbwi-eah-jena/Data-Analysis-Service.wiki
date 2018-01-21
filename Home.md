@@ -1,6 +1,10 @@
-# Welcome to the Data-Analysis-Service Wiki!
+## Welcome to the Data-Analysis-Service Wiki!
 
-This service provides visual analysis for the i4.0-demo. Therefor every message of the other services will be analyzed, recorded and displayed on the website.
+This service provides visual analysis for the project ‘i4.0-demo’ and is primarily programmed in javascript.
+
+Therefor every published message of the other services will be analysed and recorded. The recorded data which is required for the analysis of the company will be saved into a MongoDB database. The web page visualizes the recorded data in different perspectives to the company. So e.g. a worker or the management can get easily access to the visualized data anywhere with every device (independently of the operating system).
+
+***
 
 If you want to install and test this service, please visit the ['How to install?'](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/How-to-install%3F).
 
