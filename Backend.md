@@ -6,6 +6,8 @@ To use our service, we had to start an NodeJS Server which get created by the se
 
 Further we told the server that he is listen to localhost:3000 and that we want to get a console log so we see if the NodeJS Server is running. The NodeJS server has a great usage in a local environment. [(look here)](http://mqtt.org/)
 
+***
+
 ## 2. Mosquitto MQTT Broker
 
 ### 2.1 What's MQTT
@@ -32,6 +34,8 @@ The first line ensure that we already installed the mqtt module. The second line
 
 Now we are ready to connect to the mqttClient. After we created the connection and the console.log is showing that, we are also able to subscribe immediately to the topics of the mqtt broker. With the usage of the “#” we say that we want to subscribe to all messages published from other services.
 
+***
+
 ## 3. Extract information from an json-object
 
 To ensure that you always send the right data to the mongoDB you must figure out the right data from the message. The messages from other services are mostly following the rules of an json object. The message we get from the broker are following those rules. Now its task to go through the message with the help of java script and pick the right values out. As a short example that’s how the message looks like from the “orderservice”.
@@ -46,6 +50,8 @@ The first thing we do with the message is that we look if we already know this t
 
 ![](http://up.picr.de/31589351fd.jpg)
 
+***
+
 ## 4. Publish data to MongoDB
 
 After we got all necessary values from the message we upload the values to the mongoDB. To write the values into the mongoDB we use the following code.
@@ -54,9 +60,13 @@ After we got all necessary values from the message we upload the values to the m
 
 First, we connect with the MongoClient [(How to set up your MongoDB can be find here)](https://github.com/fbwi-eah-jena/Data-Analysis-Service/wiki/How-to-install%3F) via the URI. To write the values into the Database we use insertMany on the data base collection ‘fancydrink’. As shown in the picture we now give the values to the database by first giving the name “Topic” and then the value topic. We also used arrays for the ID which made it much easier to search for the values in the message.
 
+***
+
 ## 5. consol log for testing
 
 Beside that we also worked with some consol log which provide us some information about the status of the mqtt-broker, the subscribed messages and the messages which we uploaded into the mongoDB. It was an essential part to increase our workflow.
+
+***
 
 ## 6. Dataserver
 
