@@ -6,7 +6,7 @@ Therefor every published message of the other services will be analysed and reco
 
 ***
 
-### Currant Status
+### Current Status
 
 At the current state (21.01.2018) the main data of the messages with the "order/new"-topic (Order-Service) and the "product"-topic (Stock-Service) will be written into the database. At the web page only the amount of ordered juices, purees and pieces is visualized in seperate diagrams.
 
